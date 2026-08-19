@@ -1,0 +1,62 @@
+body {
+    background-color: rgb(151, 199, 246);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 20px;
+}
+
+header {
+    background-color: whitesmoke;
+    padding: 30px;
+}
+
+nav {
+    background-color: whitesmoke;
+    padding: 20px;
+    margin: 20px 0px;
+}
+
+nav a{
+    margin: 10px;
+}
+
+#about{
+    background-color: whitesmoke;
+    padding: 20px;
+    border-left: 5px solid rgb(2, 44, 86);
+    margin: 20px 0px;
+}
+
+#education{
+    background-color: whitesmoke;
+    padding: 20px;
+    border-left: 5px solid rgb(2, 44, 86);
+    margin: 20px 0px;
+}
+
+#skills{
+    background-color: whitesmoke;
+    padding: 20px;
+    border-left: 5px solid rgb(2, 44, 86);
+    margin: 20px 0px;
+}
+
+#projects{
+    background-color: whitesmoke;
+    padding: 20px;
+    border-left: 5px solid rgb(2, 44, 86);
+    margin: 20px 0px;
+    
+    article {
+        padding: 20px;
+        border-left: 5px solid rgb(2, 44, 86);
+        border-top: 5px solid rgb(2, 44, 86);
+        margin: 20px 0px;
+    }
+}
+
+#contact{
+    background-color: whitesmoke;
+    padding: 20px;
+    border-left: 5px solid rgb(2, 44, 86);
+    margin: 20px 0px;
+}
